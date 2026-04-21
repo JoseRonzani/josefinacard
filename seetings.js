@@ -31,9 +31,4 @@ window.addEventListener('load', () => {
     document.body.style.color = "blue";
   }
 });
-  var modificar = document.querySelector('.datos');
-  modificar.addEventListener("click", function (){
-    var formulario = document.querySelector('.formulario');
-    formulario.classList.toggle("block");
-})
 })
