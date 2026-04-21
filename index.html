@@ -5,14 +5,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Profile</title>
-    <link rel="stylesheet" href="css/darkstyle.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
     <main class="tarjeta">
         <header class="foto">
             <div>
-                <img src="images/imagen.jpg">
+                <img src="images/avatar.png">
             </div>
             <div>
                 <h1>Josefina Ronzani</h1>
@@ -34,14 +34,32 @@
             </div>
         </section>
         <footer class="botones">
-                <button class="btn primary">
-                    Editar Perfil
-                </button>
-                <button class="btn secondary">
-                    Compartir Perfil
-                </button>
+            <button class="btn primary">
+                Editar Perfil
+            </button>
+            <button class="btn secondary">
+                Compartir Perfil
+            </button>
         </footer>
     </main>
+    <div>
+        <form action="submit" class="formulario">
+            <input type="text" placeholder="Nombre">
+            <input type="text" placeholder="Apellido">
+            <input type="number" placeholder="Edad">
+            <input type="number" placeholder="Seguidores">
+            <input type="number" placeholder="Publicaciones">
+            <button type="submit" class="actualizarForm">Actualizar</button>
+        </form>
+    </div>
+    <footer class="cambiarModos">
+        <button id="boton">Modo oscuro</button>
+        <button class="rojo">Rojo</button>
+        <button class="verde">Verde</button>
+        <button class="azul">Azul</button>
+        <button class="datos">Modificar Datos</button>
+    </footer>
+    <script type="text/javascript" src="seetings.js"></script>
 </body>
 
 </html>
